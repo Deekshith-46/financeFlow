@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finora — Colour Swatches</title>
+  <style>
+    :root { color-scheme: light; --ink: #252A34; --muted: #737B8A; --paper: #F7F8FC; --card: #fff; --edge: #E5E8EF; --peach: #EE9078; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: radial-gradient(circle at 8% 0%, #FADCE8 0, transparent 26rem), radial-gradient(circle at 98% 20%, #D8ECFF 0, transparent 30rem), var(--paper); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; }
+    header { max-width: 1180px; margin: auto; padding: 48px 24px 24px; }
+    .eyebrow { color: #A45D4E; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; font-size: 12px; }
+    h1 { margin: 8px 0; letter-spacing: -.04em; font-size: clamp(32px, 5vw, 52px); }
+    .intro { max-width: 700px; color: var(--muted); }
+    .stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    .stat { border: 1px solid var(--edge); background: #ffffffc9; border-radius: 999px; padding: 8px 13px; font-size: 13px; }
+    main { max-width: 1180px; margin: auto; padding: 0 24px 56px; }
+    section { margin: 22px 0 34px; }
+    h2 { font-size: 20px; letter-spacing: -.02em; margin: 0 0 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(245px, 1fr)); gap: 13px; }
+    .swatch { background: var(--card); border: 1px solid var(--edge); border-radius: 17px; overflow: hidden; box-shadow: 0 7px 22px #20283a0a; }
+    .sample { height: 82px; position: relative; border-bottom: 1px solid #0000000c; }
+    .sample::after { content: ""; position: absolute; inset: 0; background-image: linear-gradient(45deg,#00000008 25%,transparent 25%,transparent 75%,#00000008 75%),linear-gradient(45deg,#00000008 25%,transparent 25%,transparent 75%,#00000008 75%); background-position: 0 0,8px 8px; background-size: 16px 16px; opacity: .3; }
+    .details { padding: 12px 14px 14px; }
+    .name { font-weight: 760; }
+    code { display: inline-block; margin-top: 3px; font: 650 13px ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .meta { margin-top: 6px; color: var(--muted); font-size: 12px; }
+    .source { margin-top: 6px; color: #555E6D; font-size: 11px; overflow-wrap: anywhere; }
+    .note { border-left: 3px solid var(--peach); background: #fff9f6; padding: 13px 15px; border-radius: 8px; color: #525966; }
+    footer { max-width: 1180px; margin: auto; padding: 0 24px 32px; color: var(--muted); font-size: 12px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">Read-only source audit</div>
+    <h1>Finora colour swatches</h1>
+    <p class="intro">Source-defined colours found in the Flutter app and web manifest. Cards include actual HEX/RGB, opacity, occurrence count, and source location. Runtime-generated ColorScheme roles and user-selected category colours are called out separately in the audit report.</p>
+    <div class="stats"><span class="stat"><b>35</b> unique 8-digit literals in Dart</span><span class="stat"><b>39</b> fixed swatches incl. named platform colors and web</span><span class="stat"><b>47</b> Dart literal occurrences</span><span class="stat"><b>16</b> AppColors tokens</span></div>
+  </header>
+  <main>
+    <section><h2>Global palette and theme</h2><div class="grid">
+      <article class="swatch"><div class="sample" style="background:#FFD6C9"></div><div class="details"><div class="name">AppColors.peach</div><code>#FFD6C9 · RGB 255, 214, 201</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/constants/app_colors.dart:4</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#FFE9E1"></div><div class="details"><div class="name">AppColors.lightPeach</div><code>#FFE9E1 · RGB 255, 233, 225</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/constants/app_colors.dart:5 · token not directly referenced by feature code</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#D8ECFF"></div><div class="details"><div class="name">AppColors.skyBlue</div><code>#D8ECFF · RGB 216, 236, 255</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/constants/app_colors.dart:6</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#FADCE8"></div><div class="details"><div class="name">AppColors.lightPink</div><code>#FADCE8 · RGB 250, 220, 232</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/constants/app_colors.dart:7</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#E9E1FF"></div><div class="details"><div class="name">AppColors.lavender</div><code>#E9E1FF · RGB 233, 225, 255</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/constants/app_colors.dart:8</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#DDF4E8"></div><div class="details"><div class="name">AppColors.mint</div><code>#DDF4E8 · RGB 221, 244, 232</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/constants/app_colors.dart:9</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#F8F9FC"></div><div class="details"><div class="name">AppColors.background</div><code>#F8F9FC · RGB 248, 249, 252</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/constants/app_colors.dart:10</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#252A34"></div><div class="details"><div class="name">AppColors.darkText</div><code>#252A34 · RGB 37, 42, 52</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/constants/app_colors.dart:11</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#8A91A0"></div><div class="details"><div class="name">AppColors.secondaryText</div><code>#8A91A0 · RGB 138, 145, 160</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/constants/app_colors.dart:12</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#151821"></div><div class="details"><div class="name">AppColors.darkBackground</div><code>#151821 · RGB 21, 24, 33</code><div class="meta">Alpha 100% · 2 literal occurrences</div><div class="source">lib/core/constants/app_colors.dart:13 · lib/features/income/screens/income_screen.dart:574</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#222735"></div><div class="details"><div class="name">AppColors.darkCard</div><code>#222735 · RGB 34, 39, 53</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/constants/app_colors.dart:14</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#292F3E"></div><div class="details"><div class="name">AppColors.darkCardSecondary</div><code>#292F3E · RGB 41, 47, 62</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/constants/app_colors.dart:15</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#56A982"></div><div class="details"><div class="name">AppColors.income</div><code>#56A982 · RGB 86, 169, 130</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/constants/app_colors.dart:16</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#E78272"></div><div class="details"><div class="name">AppColors.expense</div><code>#E78272 · RGB 231, 130, 114</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/constants/app_colors.dart:17</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#5588C8"></div><div class="details"><div class="name">AppColors.balance</div><code>#5588C8 · RGB 85, 136, 200</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/constants/app_colors.dart:18 · token not directly referenced by feature code</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#EE9078"></div><div class="details"><div class="name">AppColors.primary / auth button</div><code>#EE9078 · RGB 238, 144, 120</code><div class="meta">Alpha 100% · 2 literal occurrences</div><div class="source">lib/core/constants/app_colors.dart:19 · lib/features/auth/widgets/auth_button.dart:23</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#F5F6FA"></div><div class="details"><div class="name">Dark theme text</div><code>#F5F6FA · RGB 245, 246, 250</code><div class="meta">Alpha 100% · 3 literal occurrences</div><div class="source">lib/core/theme/dark_theme.dart:18-19, 23</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#383F50"></div><div class="details"><div class="name">Dark input outline</div><code>#383F50 · RGB 56, 63, 80</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/theme/dark_theme.dart:43</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#E9EBF0"></div><div class="details"><div class="name">Light input outline</div><code>#E9EBF0 · RGB 233, 235, 240</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/core/theme/light_theme.dart:43</div></div></article>
+    </div></section>
+    <section><h2>Income category palette</h2><div class="grid">
+      <article class="swatch"><div class="sample" style="background:#FFBFA9"></div><div class="details"><div class="name">Salary tint</div><code>#FFBFA9 · RGB 255, 191, 169</code><div class="meta">Alpha 100% · 2 literal occurrences</div><div class="source">income_repository.dart:40 · income_category_editor.dart:21</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#A8CCFF"></div><div class="details"><div class="name">Freelance tint</div><code>#A8CCFF · RGB 168, 204, 255</code><div class="meta">Alpha 100% · 2 literal occurrences</div><div class="source">income_repository.dart:41 · income_category_editor.dart:22</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#C9B5FF"></div><div class="details"><div class="name">Business tint</div><code>#C9B5FF · RGB 201, 181, 255</code><div class="meta">Alpha 100% · 2 literal occurrences</div><div class="source">income_repository.dart:42 · income_category_editor.dart:23</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#9AD9B1"></div><div class="details"><div class="name">Investments tint</div><code>#9AD9B1 · RGB 154, 217, 177</code><div class="meta">Alpha 100% · 2 literal occurrences</div><div class="source">income_repository.dart:43 · income_category_editor.dart:24</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#FFB5D0"></div><div class="details"><div class="name">Sponsorship tint</div><code>#FFB5D0 · RGB 255, 181, 208</code><div class="meta">Alpha 100% · 2 literal occurrences</div><div class="source">income_repository.dart:44 · income_category_editor.dart:25</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#FFD27F"></div><div class="details"><div class="name">Rental Income tint</div><code>#FFD27F · RGB 255, 210, 127</code><div class="meta">Alpha 100% · 2 literal occurrences</div><div class="source">income_repository.dart:45 · income_category_editor.dart:26</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#9FD9DB"></div><div class="details"><div class="name">Other Income tint</div><code>#9FD9DB · RGB 159, 217, 219</code><div class="meta">Alpha 100% · 2 literal occurrences</div><div class="source">income_repository.dart:46 · income_category_editor.dart:27</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#D8B8A0"></div><div class="details"><div class="name">Custom category editor choice</div><code>#D8B8A0 · RGB 216, 184, 160</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">income_category_editor.dart:28</div></div></article>
+    </div></section>
+    <section><h2>Charts and income background</h2><div class="grid">
+      <article class="swatch"><div class="sample" style="background:#91C4F2"></div><div class="details"><div class="name">Dashboard income series</div><code>#91C4F2 · RGB 145, 196, 242</code><div class="meta">Alpha 100% · 2 literal occurrences</div><div class="source">lib/features/shell/screens/financeflow_home_screen.dart:393, 412</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#171B28"></div><div class="details"><div class="name">Income dark gradient stop</div><code>#171B28 · RGB 23, 27, 40</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/features/income/screens/income_screen.dart:574</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#FFF8F8"></div><div class="details"><div class="name">Income light gradient stop</div><code>#FFF8F8 · RGB 255, 248, 248</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/features/income/screens/income_screen.dart:575</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#F6F8FF"></div><div class="details"><div class="name">Income light gradient stop</div><code>#F6F8FF · RGB 246, 248, 255</code><div class="meta">Alpha 100% · 1 literal occurrence</div><div class="source">lib/features/income/screens/income_screen.dart:575</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#473446"></div><div class="details"><div class="name">Dark ambient pink orb</div><code>#473446 · RGB 71, 52, 70</code><div class="meta">Alpha 100% base · rendered at 62% alpha</div><div class="source">lib/features/income/screens/income_screen.dart:583</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#293C51"></div><div class="details"><div class="name">Dark ambient blue orb</div><code>#293C51 · RGB 41, 60, 81</code><div class="meta">Alpha 100% base · rendered at 62% alpha</div><div class="source">lib/features/income/screens/income_screen.dart:591</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#443A54"></div><div class="details"><div class="name">Dark ambient lavender orb</div><code>#443A54 · RGB 68, 58, 84</code><div class="meta">Alpha 100% base · rendered at 62% alpha</div><div class="source">lib/features/income/screens/income_screen.dart:599</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#FFFFFF"></div><div class="details"><div class="name">Explicit white border base</div><code>#FFFFFF · RGB 255, 255, 255</code><div class="meta">Alpha 100% base · glass border uses 90% light / 8% dark</div><div class="source">lib/features/income/widgets/income_glass_card.dart:43</div></div></article>
+    </div></section>
+    <section><h2>Platform and named Flutter colors</h2><div class="grid">
+      <article class="swatch"><div class="sample" style="background:#0175C2"></div><div class="details"><div class="name">Web manifest background/theme</div><code>#0175C2 · RGB 1, 117, 194</code><div class="meta">Alpha 100% · 2 manifest properties</div><div class="source">web/manifest.json:6-7</div></div></article>
+      <article class="swatch"><div class="sample" style="background-color:#ddd;background-image:linear-gradient(45deg,#fff 25%,transparent 25%,transparent 75%,#fff 75%),linear-gradient(45deg,#fff 25%,transparent 25%,transparent 75%,#fff 75%);background-size:16px 16px;background-position:0 0,8px 8px"></div><div class="details"><div class="name">Colors.white70</div><code>#B3FFFFFF · RGB 255, 255, 255</code><div class="meta">Alpha 70% · 5 named references</div><div class="source">Income form, category details/list, transaction details</div></div></article>
+      <article class="swatch"><div class="sample" style="background:#000000"></div><div class="details"><div class="name">Colors.black / Linux view background</div><code>#FF000000 · RGB 0, 0, 0</code><div class="meta">Alpha 100% base · 2 named Dart references plus Linux background</div><div class="source">lib/features/shell/screens/financeflow_home_screen.dart:67 · lib/features/income/widgets/income_glass_card.dart:48 · linux/runner/my_application.cc:65</div></div></article>
+      <article class="swatch"><div class="sample" style="background:repeating-conic-gradient(#888 0% 25%,#eee 0% 50%) 50% / 18px 18px"></div><div class="details"><div class="name">Colors.transparent</div><code>#00000000 · RGB 0, 0, 0</code><div class="meta">Alpha 0% · 4 named references</div><div class="source">Global app-bar tints, category selection outline, unselected nav item</div></div></article>
+    </div></section>
+    <p class="note"><b>Dynamic values:</b> the two global ColorSchemes generate roles from the peach seed at runtime; saved category colors can be user-selected; glass alpha blends depend on their backdrop; Android v21 launch background follows the OS. Those values cannot be represented by one source-fixed HEX.</p>
+  </main>
+  <footer>Generated from the checked-in source inventory. For complete screen-by-screen details, opacity calculations, recommendations, and caveats, see docs/FINORA_COLOR_AUDIT.md.</footer>
+</body>
+</html>

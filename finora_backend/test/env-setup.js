@@ -1,0 +1,10 @@
+process.env.NODE_ENV ??= 'test';
+process.env.PORT ??= '8080';
+process.env.MONGODB_URI ??= 'mongodb://127.0.0.1:27017/finora_test';
+process.env.JWT_ACCESS_SECRET ??= 'finora-test-secret-only-not-for-production-123456';
+process.env.JWT_ISSUER ??= 'finora-api-test';
+process.env.JWT_AUDIENCE ??= 'finora-mobile-test';
+process.env.ACCESS_TOKEN_TTL ??= '15m';
+process.env.REFRESH_TOKEN_DAYS ??= '30';
+process.env.BCRYPT_ROUNDS ??= '10';
+process.env.CORS_ORIGINS ??= '';

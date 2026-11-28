@@ -1,0 +1,1 @@
+Postman requests are in `Finora API.postman_collection.json`. Set collection variables `baseUrl`, `accessToken`, and `refreshToken`. Register/login response scripts can be used to store tokens locally; never commit a workspace/environment containing real tokens or credentials.
